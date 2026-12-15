@@ -1,0 +1,8 @@
+{
+  "name": "لیور کالکشن",
+  "description": "پیش‌نمایش فروشگاه اینترنتی لیور کالکشن (LIOR COLLECTION) — تولید و پخش عمده انواع پوشاک تیشرت، کراپ، شلوار جاگر، دورس و هودی",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
